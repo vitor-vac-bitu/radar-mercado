@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Dívida bruta sobe a 83,7% do PIB em outubro"
+      "headline": "Trabuco sinaliza foco fiscal à frente da Fazenda"
     },
     {
       "time": "07h31",
-      "headline": "Dados fracos de emprego pressionam juros e real"
+      "headline": "Trabuco promete estabilizar dívida pública à frente da Fazenda"
     },
     {
       "time": "07h31",
-      "headline": "Caged fraco reforça aposta em corte da Selic"
+      "headline": "Dólar rompe R$ 5,58 e Ibovespa cai 2% com realização"
     },
     {
       "time": "07h31",
-      "headline": "Trabuco estreia em evento da Febraban nesta terça"
+      "headline": "Treasury de 10 anos volta a superar 5%"
     },
     {
       "time": "07h31",
-      "headline": "Durigan e Trabuco iniciam transição na Fazenda"
-    },
-    {
-      "time": "13h31",
-      "headline": "Bancada do PT propõe corte fiscal de R$ 1 tri"
-    },
-    {
-      "time": "13h31",
-      "headline": "Galípolo reafirma foco na meta de inflação"
-    },
-    {
-      "time": "13h31",
-      "headline": "Zona do euro: inflação desacelera e reduz pressão sobre BCE"
-    },
-    {
-      "time": "13h31",
-      "headline": "Fiesp vê piora na indústria e pessimismo para 2027"
-    },
-    {
-      "time": "13h31",
-      "headline": "Confiança do comércio cai pelo 5º mês seguido"
-    },
-    {
-      "time": "19h31",
-      "headline": "Petróleo dispara com risco de escalada Irã-EUA"
-    },
-    {
-      "time": "19h31",
-      "headline": "Dólar fecha em alta com exterior pressionando o real"
-    },
-    {
-      "time": "19h31",
-      "headline": "DI futuro corrige alta após seis pregões de queda"
-    },
-    {
-      "time": "19h31",
-      "headline": "Ibovespa cai 2% com bancos; BB sobe com realização de lucro"
-    },
-    {
-      "time": "19h31",
-      "headline": "Galípolo: crescimento via consumo se esgotou"
+      "headline": "Marcus Pestana deixa comando da IFI"
     }
   ]
 }
