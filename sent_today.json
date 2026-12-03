@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "headlines": [
     {
-      "time": "07h31",
-      "headline": "Trabuco sinaliza foco fiscal à frente da Fazenda"
-    },
-    {
-      "time": "07h31",
-      "headline": "Trabuco promete estabilizar dívida pública à frente da Fazenda"
-    },
-    {
-      "time": "07h31",
-      "headline": "Dólar rompe R$ 5,58 e Ibovespa cai 2% com realização"
-    },
-    {
-      "time": "07h31",
-      "headline": "Treasury de 10 anos volta a superar 5%"
-    },
-    {
-      "time": "07h31",
-      "headline": "Marcus Pestana deixa comando da IFI"
+      "time": "13h31",
+      "headline": "Lula anuncia novo pacote fiscal nesta sexta"
     },
     {
       "time": "13h31",
-      "headline": "PIB brasileiro cai 0,4% no 3º trimestre"
+      "headline": "Governo estuda gatilho fiscal para nova PEC"
     },
     {
       "time": "13h31",
-      "headline": "Durigan confirma novo pacote fiscal"
+      "headline": "Mercado reage morno a novo pacote fiscal"
     },
     {
       "time": "13h31",
-      "headline": "Fundos de infraestrutura têm saída recorde em novembro"
+      "headline": "Dólar sobe com PEC fiscal e aversão a risco global"
     },
     {
       "time": "13h31",
-      "headline": "BC vê risco elevado no crédito às famílias"
-    },
-    {
-      "time": "13h31",
-      "headline": "Japão sinaliza possível intervenção cambial"
-    },
-    {
-      "time": "19h31",
-      "headline": "Governo prepara PEC fiscal com impacto de até R$ 80 bi"
-    },
-    {
-      "time": "19h31",
-      "headline": "Lula reúne Congresso para discutir ajuste fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "Motta convoca esforço concentrado e articula pacote fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "SPE vê viés de baixa para PIB de 2026 e 2027"
-    },
-    {
-      "time": "19h31",
-      "headline": "Kapitalo volta a comprar Brasil após indicação de Trabuco"
+      "headline": "PSD indica Domingos Neto para Agricultura"
     }
   ]
 }
