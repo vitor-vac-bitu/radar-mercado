@@ -1,45 +1,21 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "headlines": [
     {
-      "time": "13h31",
-      "headline": "Lula anuncia novo pacote fiscal nesta sexta"
+      "time": "07h31",
+      "headline": "Dólar dispara a R$ 5,69 com ruído fiscal"
     },
     {
-      "time": "13h31",
-      "headline": "Governo estuda gatilho fiscal para nova PEC"
+      "time": "07h31",
+      "headline": "Ajuste fiscal limitado derruba ativos locais"
     },
     {
-      "time": "13h31",
-      "headline": "Mercado reage morno a novo pacote fiscal"
+      "time": "07h31",
+      "headline": "Governo descarta mudanças estruturais no pacote fiscal"
     },
     {
-      "time": "13h31",
-      "headline": "Dólar sobe com PEC fiscal e aversão a risco global"
-    },
-    {
-      "time": "13h31",
-      "headline": "PSD indica Domingos Neto para Agricultura"
-    },
-    {
-      "time": "19h31",
-      "headline": "Juros futuros disparam com resistência fiscal do governo"
-    },
-    {
-      "time": "19h31",
-      "headline": "Risco fiscal pressiona juros, dólar e Ibovespa"
-    },
-    {
-      "time": "19h31",
-      "headline": "Dólar dispara 1,76% com fiscal e PMI dos EUA"
-    },
-    {
-      "time": "19h31",
-      "headline": "Ibovespa cai com resistência do governo a ajuste fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "Risco fiscal lidera preocupações do sistema financeiro, diz BC"
+      "time": "07h31",
+      "headline": "Tesouro reduz oferta de LFTs em meio a apetite fraco"
     }
   ]
 }
