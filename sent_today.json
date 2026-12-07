@@ -1,61 +1,25 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Dólar dispara a R$ 5,69 com ruído fiscal"
+      "headline": "Governo mira R$ 80 bi em ajuste fiscal para 2027"
     },
     {
       "time": "07h31",
-      "headline": "Ajuste fiscal limitado derruba ativos locais"
+      "headline": "Copom deve manter Selic em 13,75% nesta semana"
     },
     {
       "time": "07h31",
-      "headline": "Governo descarta mudanças estruturais no pacote fiscal"
+      "headline": "Gasto com juros do setor público chega a 9% do PIB"
     },
     {
       "time": "07h31",
-      "headline": "Tesouro reduz oferta de LFTs em meio a apetite fraco"
+      "headline": "Liquidação da BMP pode afetar FIDCs"
     },
     {
-      "time": "13h31",
-      "headline": "Governo adia pacote fiscal para segunda-feira"
-    },
-    {
-      "time": "13h31",
-      "headline": "PEC fiscal testa influência de Trabuco na Fazenda"
-    },
-    {
-      "time": "13h31",
-      "headline": "EUA perdem 6 mil vagas em novembro, surpresa negativa"
-    },
-    {
-      "time": "13h31",
-      "headline": "OCDE corta projeção de crescimento do Brasil"
-    },
-    {
-      "time": "13h31",
-      "headline": "IFI eleva estimativa de juro neutro para 6,1%"
-    },
-    {
-      "time": "19h31",
-      "headline": "Juros futuros sobem com estresse fiscal doméstico"
-    },
-    {
-      "time": "19h31",
-      "headline": "Goldman vê dólar a R$ 5,45 com ajuste fiscal crível"
-    },
-    {
-      "time": "19h31",
-      "headline": "Dólar fecha em alta a R$ 5,7084 com dólar forte no exterior"
-    },
-    {
-      "time": "19h31",
-      "headline": "Ibovespa fecha em queda com cautela antes da PEC fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "Absolute vê ceticismo do mercado apesar de Trabuco na Fazenda"
+      "time": "07h31",
+      "headline": "Trump pede corte 'gigantesco' de juros antes do Fed"
     }
   ]
 }
