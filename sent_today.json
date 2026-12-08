@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Governo mira R$ 80 bi em ajuste fiscal para 2027"
+      "headline": "Governo amplia ajuste fiscal com teto de gastos mais rígido"
     },
     {
       "time": "07h31",
-      "headline": "Copom deve manter Selic em 13,75% nesta semana"
+      "headline": "PEC fiscal decepciona e mercado devolve ganhos"
     },
     {
       "time": "07h31",
-      "headline": "Gasto com juros do setor público chega a 9% do PIB"
+      "headline": "Dólar cai 0,24% após detalhes do pacote fiscal"
     },
     {
       "time": "07h31",
-      "headline": "Liquidação da BMP pode afetar FIDCs"
+      "headline": "Governo prevê IOF sobre novos títulos incentivados"
     },
     {
       "time": "07h31",
-      "headline": "Trump pede corte 'gigantesco' de juros antes do Fed"
-    },
-    {
-      "time": "13h31",
-      "headline": "Governo detalha nova etapa do pacote fiscal"
-    },
-    {
-      "time": "13h31",
-      "headline": "Mercado reage a limite de 1,5% na PEC fiscal"
-    },
-    {
-      "time": "13h31",
-      "headline": "Governo prepara nova etapa do ajuste fiscal"
-    },
-    {
-      "time": "13h31",
-      "headline": "Governo prepara nova etapa do ajuste fiscal"
-    },
-    {
-      "time": "13h31",
-      "headline": "Felipe Salto deve integrar equipe de Trabuco"
-    },
-    {
-      "time": "19h31",
-      "headline": "Dólar e Ibovespa reagem a pacote fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "Governo propõe elevar CSLL de bancos para 25%"
-    },
-    {
-      "time": "19h31",
-      "headline": "Governo vai cobrar IOF sobre LCI e LCA novas"
-    },
-    {
-      "time": "19h31",
-      "headline": "Liquidação da BMP atinge R$ 8,1 bi em CRI, CRA e debêntures"
-    },
-    {
-      "time": "19h31",
-      "headline": "EUA correm risco de shutdown a partir de sábado"
+      "headline": "Verde reduz hedge após indicação de Trabuco"
     }
   ]
 }
