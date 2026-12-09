@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Governo amplia ajuste fiscal com teto de gastos mais rígido"
+      "headline": "Copom deve manter Selic em 13,75% nesta quarta"
     },
     {
       "time": "07h31",
-      "headline": "PEC fiscal decepciona e mercado devolve ganhos"
+      "headline": "Senado pauta PEC do ajuste fiscal nesta quarta"
     },
     {
       "time": "07h31",
-      "headline": "Dólar cai 0,24% após detalhes do pacote fiscal"
+      "headline": "Dólar a R$ 5,72 com mercado atento ao pacote fiscal"
     },
     {
       "time": "07h31",
-      "headline": "Governo prevê IOF sobre novos títulos incentivados"
+      "headline": "Citi vê 'efeito Trabuco' como passageiro sem novo ajuste fiscal"
     },
     {
       "time": "07h31",
-      "headline": "Verde reduz hedge após indicação de Trabuco"
-    },
-    {
-      "time": "13h31",
-      "headline": "Mercado defende ajuste fiscal de R$ 3 tri em dez anos"
-    },
-    {
-      "time": "13h31",
-      "headline": "Senado adia definição da alíquota da CBS"
-    },
-    {
-      "time": "13h31",
-      "headline": "IPC-S acelera a 0,66% na 1ª quadrissemana de dezembro"
-    },
-    {
-      "time": "13h31",
-      "headline": "Pacote fiscal remaneja gastos de educação via Fundeb"
-    },
-    {
-      "time": "13h31",
-      "headline": "Trabuco reduz frustração do mercado com pacote fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "Ibovespa cede com risco fiscal; BB dispara 7,45%"
-    },
-    {
-      "time": "19h31",
-      "headline": "DI sobe com ceticismo sobre nova PEC fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "Acordo fecha votação da PEC fiscal para esta semana"
-    },
-    {
-      "time": "19h31",
-      "headline": "Febraban critica aumento da CSLL sobre bancos"
-    },
-    {
-      "time": "19h31",
-      "headline": "BTG mede impacto da alta da CSLL nos bancos"
+      "headline": "Kanczuk: dívida só estabiliza em 2042, acima de 100% do PIB"
     }
   ]
 }
