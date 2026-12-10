@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Copom deve manter Selic em 13,75% nesta quarta"
+      "headline": "Mercado foca em indicações futuras ao Copom"
     },
     {
       "time": "07h31",
-      "headline": "Senado pauta PEC do ajuste fiscal nesta quarta"
+      "headline": "Fed sobe juros e projeta mais altas em 2026"
     },
     {
       "time": "07h31",
-      "headline": "Dólar a R$ 5,72 com mercado atento ao pacote fiscal"
+      "headline": "Câmara aprova ajuste fiscal com CIDE-digital e CSLL de bancos"
     },
     {
       "time": "07h31",
-      "headline": "Citi vê 'efeito Trabuco' como passageiro sem novo ajuste fiscal"
+      "headline": "Senado aprova CBS de 10,5% para 2027"
     },
     {
       "time": "07h31",
-      "headline": "Kanczuk: dívida só estabiliza em 2042, acima de 100% do PIB"
-    },
-    {
-      "time": "13h31",
-      "headline": "Resistência no Congresso ao corte de emendas na PEC fiscal"
-    },
-    {
-      "time": "13h31",
-      "headline": "Juros futuros caem forte na véspera do Copom"
-    },
-    {
-      "time": "13h31",
-      "headline": "IFI vê risco de arcabouço perder força mais cedo"
-    },
-    {
-      "time": "13h31",
-      "headline": "IGP-M acelera para 0,90% na prévia de dezembro"
-    },
-    {
-      "time": "13h31",
-      "headline": "Relator reduz alíquota da CBS para 10,5%"
-    },
-    {
-      "time": "19h31",
-      "headline": "Fed sobe juros a 4%-4,25% e sinaliza altas em 2027"
-    },
-    {
-      "time": "19h31",
-      "headline": "Fed se divide sobre ritmo de alta de juros em 2027"
-    },
-    {
-      "time": "19h31",
-      "headline": "Senado vota PEC de ajuste fiscal nesta quarta"
-    },
-    {
-      "time": "19h31",
-      "headline": "Congresso reduz corte de emendas de bancada no ajuste fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "Mudança em regra de DTAs divide bancos"
+      "headline": "PL propõe Cide Digital de 5% sobre big techs"
     }
   ]
 }
