@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Mercado foca em indicações futuras ao Copom"
+      "headline": "Câmara aprova em 1º turno PEC do ajuste fiscal"
     },
     {
       "time": "07h31",
-      "headline": "Fed sobe juros e projeta mais altas em 2026"
+      "headline": "Ibovespa cai e dólar sobe a R$ 5,78"
     },
     {
       "time": "07h31",
-      "headline": "Câmara aprova ajuste fiscal com CIDE-digital e CSLL de bancos"
+      "headline": "Dólar sobe 1,71% e vai a R$ 5,78 com aversão a risco"
     },
     {
       "time": "07h31",
-      "headline": "Senado aprova CBS de 10,5% para 2027"
+      "headline": "Congresso reduz pacote fiscal em R$ 8 bi para 2027"
     },
     {
       "time": "07h31",
-      "headline": "PL propõe Cide Digital de 5% sobre big techs"
-    },
-    {
-      "time": "13h31",
-      "headline": "Dólar dispara com desconfiança sobre pacote fiscal"
-    },
-    {
-      "time": "13h31",
-      "headline": "Juros futuros recuam ao exterior e ao Copom"
-    },
-    {
-      "time": "13h31",
-      "headline": "BofA vê 2027 como 'ano perdido' para o Brasil"
-    },
-    {
-      "time": "13h31",
-      "headline": "Juros altos nos EUA pressionam real e Ibovespa"
-    },
-    {
-      "time": "13h31",
-      "headline": "Relator tira repasse direto do pré-sal ao fundo fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "Manobra em PEC fiscal falha, mas deixa marca"
-    },
-    {
-      "time": "19h31",
-      "headline": "Ibovespa cai 1,40% com PEC fiscal e tombo em Wall Street"
-    },
-    {
-      "time": "19h31",
-      "headline": "Wall Street tem sell-off após CPI e sinalização do Fed"
-    },
-    {
-      "time": "19h31",
-      "headline": "BlackRock vê PEC como primeiro passo fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "Motta apensa PEC fiscal à Previdência para acelerar votação"
+      "headline": "Câmara vota liberação de doação empresarial a campanhas"
     }
   ]
 }
