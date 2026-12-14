@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Câmara aprova em 1º turno PEC do ajuste fiscal"
+      "headline": "Desidratação do ajuste fiscal pressiona Trabuco"
     },
     {
       "time": "07h31",
-      "headline": "Ibovespa cai e dólar sobe a R$ 5,78"
+      "headline": "Indicadores de outubro confirmam atividade fraca"
     },
     {
       "time": "07h31",
-      "headline": "Dólar sobe 1,71% e vai a R$ 5,78 com aversão a risco"
+      "headline": "STF pode liberar escala 5x2 nesta semana"
     },
     {
       "time": "07h31",
-      "headline": "Congresso reduz pacote fiscal em R$ 8 bi para 2027"
+      "headline": "Congresso pode derrubar vetos a reajuste do funcionalismo"
     },
     {
       "time": "07h31",
-      "headline": "Câmara vota liberação de doação empresarial a campanhas"
-    },
-    {
-      "time": "13h31",
-      "headline": "IPCA acelera a 0,36% em novembro, 12 meses em 4,82%"
-    },
-    {
-      "time": "13h31",
-      "headline": "Petróleo cai mais de 5% em dia de aversão a risco"
-    },
-    {
-      "time": "13h31",
-      "headline": "Goolsbee vê Fed atrasado no combate à inflação"
-    },
-    {
-      "time": "13h31",
-      "headline": "Câmara aprova PEC do ajuste fiscal em 2º turno"
-    },
-    {
-      "time": "13h31",
-      "headline": "Tombo do petróleo derruba juros futuros"
-    },
-    {
-      "time": "19h31",
-      "headline": "Congresso promulga PEC do ajuste fiscal"
-    },
-    {
-      "time": "19h31",
-      "headline": "S&P rebaixa perfil de crédito individual do BB"
-    },
-    {
-      "time": "19h31",
-      "headline": "Caixa pode gastar R$ 30 bi com BRB"
-    },
-    {
-      "time": "19h31",
-      "headline": "Ajuste fiscal: impacto cai para R$ 92 bi após Congresso"
-    },
-    {
-      "time": "19h31",
-      "headline": "Senado dos EUA vota projeto para evitar shutdown"
+      "headline": "Vinland vê Ibovespa estável mas small caps sob pressão em 2027"
     }
   ]
 }
