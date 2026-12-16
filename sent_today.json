@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Ibovespa perde suporte dos 164 mil pontos"
+      "headline": "Ata do Copom reforça juro real mais baixo"
     },
     {
       "time": "07h31",
-      "headline": "Governo e BC buscam saída para crise do BRB"
+      "headline": "Trabuco negocia permanência de Ceron na Fazenda"
     },
     {
       "time": "07h31",
-      "headline": "Durigan descarta compra do BRB pela Caixa"
+      "headline": "PL do teto do Simples preocupa equipe econômica"
     },
     {
       "time": "07h31",
-      "headline": "Dólar fecha a R$ 5,77 e Ibovespa renova mínima"
+      "headline": "CNI corta projeção de PIB para 2026 e 2027"
     },
     {
       "time": "07h31",
-      "headline": "Atividade fraca em outubro reforça risco para 2027"
-    },
-    {
-      "time": "13h31",
-      "headline": "Copom: expectativas de inflação pioram e Selic segue em 13,75%"
-    },
-    {
-      "time": "13h31",
-      "headline": "BC vê desaceleração mais forte, mas mantém cautela nos juros"
-    },
-    {
-      "time": "13h31",
-      "headline": "Copom reforça tom restritivo na ata"
-    },
-    {
-      "time": "13h31",
-      "headline": "Caixa de gestores bate recorde e apetite por risco despenca"
-    },
-    {
-      "time": "13h31",
-      "headline": "Rombo do BRB chega a R$ 30 bi, diz governo"
-    },
-    {
-      "time": "19h31",
-      "headline": "DI futuro cai pela quinta sessão seguida"
-    },
-    {
-      "time": "19h31",
-      "headline": "Governo propõe cortar R$ 17,8 bi no Orçamento de 2027"
-    },
-    {
-      "time": "19h31",
-      "headline": "Trabuco avança montagem de equipe na Fazenda"
-    },
-    {
-      "time": "19h31",
-      "headline": "Senado pode votar PEC do fim da reeleição nesta semana"
-    },
-    {
-      "time": "19h31",
-      "headline": "Dólar fecha perto da estabilidade com liquidez baixa"
+      "headline": "PL amplia uso de créditos tributários de bancos"
     }
   ]
 }
