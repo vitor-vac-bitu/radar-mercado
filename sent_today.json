@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Adiamento da reforma tributária custa R$ 10 bi à União"
+      "headline": "Julgamento sobre adiamento da CBS vai a plenário"
     },
     {
       "time": "07h31",
-      "headline": "Risco de recessão alivia curva de juros"
+      "headline": "Economistas veem 2027 estagnado, Trabuco traz alívio fiscal"
     },
     {
       "time": "07h31",
-      "headline": "FGV Ibre vê recessão técnica e PIB negativo em 2027"
+      "headline": "Empresas derrubam na Justiça item do ajuste fiscal"
     },
     {
       "time": "07h31",
-      "headline": "Governo articula socorro ao BRB ainda em 2024"
+      "headline": "Mercado e os desafios fiscais de Trabuco"
     },
     {
       "time": "07h31",
-      "headline": "Banco Mundial vê risco sistêmico na concentração da B3"
-    },
-    {
-      "time": "13h31",
-      "headline": "Focus: mercado eleva IPCA de 2027 e corta Selic"
-    },
-    {
-      "time": "13h31",
-      "headline": "Juros futuros sobem com piora do Focus"
-    },
-    {
-      "time": "13h31",
-      "headline": "STF pode homologar acordo para adiar reforma tributária"
-    },
-    {
-      "time": "13h31",
-      "headline": "Senado dos EUA aperta controle de exportação de chips"
-    },
-    {
-      "time": "13h31",
-      "headline": "Estrangeiro amplia saída da B3 em dezembro"
-    },
-    {
-      "time": "19h31",
-      "headline": "Adiamento da CBS custaria R$ 10 bi à União"
-    },
-    {
-      "time": "19h31",
-      "headline": "Focus: Selic deve recuar só em 2027"
-    },
-    {
-      "time": "19h31",
-      "headline": "MDB confirma três ministros para o Lula 4"
-    },
-    {
-      "time": "19h31",
-      "headline": "Dólar fecha estável no Brasil, descolado do exterior"
-    },
-    {
-      "time": "19h31",
-      "headline": "Câmara flexibiliza regras de emendas de bancada"
+      "headline": "STF aprova súmula vinculante contra pautas-bomba"
     }
   ]
 }
