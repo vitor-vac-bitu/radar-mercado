@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "headlines": [
     {
-      "time": "07h31",
-      "headline": "Julgamento sobre adiamento da CBS vai a plenário"
+      "time": "07h30",
+      "headline": "Trabuco define equipe para o Ministério da Fazenda"
     },
     {
-      "time": "07h31",
-      "headline": "Economistas veem 2027 estagnado, Trabuco traz alívio fiscal"
+      "time": "07h30",
+      "headline": "Juros caem e Ibovespa reduz perdas com Pessôa na Fazenda"
     },
     {
-      "time": "07h31",
-      "headline": "Empresas derrubam na Justiça item do ajuste fiscal"
+      "time": "07h30",
+      "headline": "Espaço para corte da Selic em 2027 segue limitado"
     },
     {
-      "time": "07h31",
-      "headline": "Mercado e os desafios fiscais de Trabuco"
+      "time": "07h30",
+      "headline": "Quaest: aprovação de Lula cai para 47%"
     },
     {
-      "time": "07h31",
-      "headline": "STF aprova súmula vinculante contra pautas-bomba"
-    },
-    {
-      "time": "13h31",
-      "headline": "Dólar sobe e Ibovespa cai com reforma tributária adiada"
-    },
-    {
-      "time": "13h31",
-      "headline": "Petróleo sobe com tensão geopolítica no Oriente Médio"
-    },
-    {
-      "time": "13h31",
-      "headline": "Minério a US$ 85 pressiona margens de Vale e CMIN3"
-    },
-    {
-      "time": "13h31",
-      "headline": "China mantém trunfo em minerais críticos sobre o Ocidente"
-    },
-    {
-      "time": "13h31",
-      "headline": "Estrangeiro volta às ações na B3 em dezembro"
-    },
-    {
-      "time": "19h30",
-      "headline": "DI cede com rumor de Samuel Pessôa na equipe de Trabuco"
-    },
-    {
-      "time": "19h30",
-      "headline": "Trabuco define equipe da Fazenda nesta quarta"
-    },
-    {
-      "time": "19h30",
-      "headline": "Mercado reage a rumor de equipe de Trabuco na Fazenda"
-    },
-    {
-      "time": "19h30",
-      "headline": "Dólar fecha estável com liquidez baixa"
-    },
-    {
-      "time": "19h30",
-      "headline": "Ibovespa cai 0,86% com rumores sobre equipe de Trabuco"
+      "time": "07h30",
+      "headline": "Lei de chips dos EUA ameaça trégua comercial com a China"
     }
   ]
 }
