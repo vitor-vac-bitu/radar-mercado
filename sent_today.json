@@ -1,65 +1,21 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "headlines": [
     {
-      "time": "07h31",
-      "headline": "Dólar recua com equipe econômica de Trabuco definida"
+      "time": "07h30",
+      "headline": "BC reduz projeção de PIB 2027 para 0,7%"
     },
     {
-      "time": "07h31",
-      "headline": "Standard Chartered vê aceno fiscal do governo Lula"
+      "time": "07h30",
+      "headline": "Bolsa brasileira cada vez mais refém do capital estrangeiro"
     },
     {
-      "time": "07h31",
-      "headline": "EUA e China estendem trégua tarifária até julho de 2027"
+      "time": "07h30",
+      "headline": "DF cria estatal para socorrer o BRB"
     },
     {
-      "time": "07h31",
-      "headline": "Japão prevê orçamento recorde de US$ 938 bi em 2027"
-    },
-    {
-      "time": "07h31",
-      "headline": "CLDF aprova estatal para limpar balanço do BRB"
-    },
-    {
-      "time": "13h30",
-      "headline": "IPCA-15 reacende temor com fim da escala 6x1"
-    },
-    {
-      "time": "13h30",
-      "headline": "Dólar perto de máxima de 21 meses com Fed mais hawkish"
-    },
-    {
-      "time": "13h30",
-      "headline": "Reforma tributária tem 96 pontos sem regulamentação"
-    },
-    {
-      "time": "13h30",
-      "headline": "Lula pede retirada de 11 projetos de lei do Congresso"
-    },
-    {
-      "time": "13h30",
-      "headline": "PRIO anuncia primeiro dividendo e bancos elevam projeções"
-    },
-    {
-      "time": "19h30",
-      "headline": "Nova lei flexibiliza uso de DTAs por bancos"
-    },
-    {
-      "time": "19h30",
-      "headline": "PGR pede que Fachin retome caso Master de Mendonça"
-    },
-    {
-      "time": "19h30",
-      "headline": "Wall Street sobe na véspera de Natal com IA em alta"
-    },
-    {
-      "time": "19h30",
-      "headline": "Petróleo fecha misto apesar de ataques no Estreito de Ormuz"
-    },
-    {
-      "time": "19h30",
-      "headline": "Ouro sobe no dia, mas cai na semana"
+      "time": "07h30",
+      "headline": "UE restringe GNL russo do Ártico a partir de janeiro"
     }
   ]
 }
