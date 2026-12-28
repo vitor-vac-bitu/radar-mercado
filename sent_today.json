@@ -1,53 +1,25 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "headlines": [
     {
       "time": "07h30",
-      "headline": "BC reduz projeção de PIB 2027 para 0,7%"
+      "headline": "IPCA-15 acelera em dezembro e supera teto da meta"
     },
     {
       "time": "07h30",
-      "headline": "Bolsa brasileira cada vez mais refém do capital estrangeiro"
+      "headline": "Ataque dos EUA a Cuba pressiona mercados globais"
     },
     {
       "time": "07h30",
-      "headline": "DF cria estatal para socorrer o BRB"
+      "headline": "EUA atacam instalações militares em Cuba"
     },
     {
       "time": "07h30",
-      "headline": "UE restringe GNL russo do Ártico a partir de janeiro"
+      "headline": "Trump chama Fed de 'maior inimigo' dos EUA"
     },
     {
-      "time": "13h30",
-      "headline": "UBP vê fiscal como chave para o real em 2027"
-    },
-    {
-      "time": "13h30",
-      "headline": "Neuberger vê cautela com carry trade do real em 2026"
-    },
-    {
-      "time": "13h30",
-      "headline": "Brasil quase ultrapassa Itália no ranking do PIB"
-    },
-    {
-      "time": "13h30",
-      "headline": "Lula promete tarifa zero e cesta básica sem imposto em 2027"
-    },
-    {
-      "time": "19h30",
-      "headline": "Fachin analisa pedido da PGR no caso Master"
-    },
-    {
-      "time": "19h30",
-      "headline": "China amplia estímulo fiscal em meio a atrito com EUA"
-    },
-    {
-      "time": "19h30",
-      "headline": "Trump taxa em 100% importação de carvão antracitoso"
-    },
-    {
-      "time": "19h30",
-      "headline": "Trump sanciona lei de chips e China ameaça retaliar"
+      "time": "07h30",
+      "headline": "Nova equipe de Trabuco na Fazenda mistura ortodoxos e heterodoxos"
     }
   ]
 }
