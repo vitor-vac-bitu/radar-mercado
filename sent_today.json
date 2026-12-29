@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "headlines": [
     {
-      "time": "07h30",
-      "headline": "IPCA-15 acelera em dezembro e supera teto da meta"
+      "time": "07h31",
+      "headline": "Tesouro eleva projeção de dívida pública"
     },
     {
-      "time": "07h30",
-      "headline": "Ataque dos EUA a Cuba pressiona mercados globais"
+      "time": "07h31",
+      "headline": "Mercado vê déficit primário em 2027, não superávit"
     },
     {
-      "time": "07h30",
-      "headline": "EUA atacam instalações militares em Cuba"
+      "time": "07h31",
+      "headline": "Governo quer monitorar R$ 547 bi em benefícios fiscais"
     },
     {
-      "time": "07h30",
-      "headline": "Trump chama Fed de 'maior inimigo' dos EUA"
+      "time": "07h31",
+      "headline": "Restrição do CMN seca ofertas de FIDCs de créditos judiciais"
     },
     {
-      "time": "07h30",
-      "headline": "Nova equipe de Trabuco na Fazenda mistura ortodoxos e heterodoxos"
-    },
-    {
-      "time": "13h30",
-      "headline": "Focus: IPCA 2026 sobe a 5,21%, PIB cai a 1,67%"
-    },
-    {
-      "time": "13h30",
-      "headline": "Inadimplência bate recorde em novembro, a 5,2%"
-    },
-    {
-      "time": "13h30",
-      "headline": "T. Rowe Price vê real mais fraco em 2027"
-    },
-    {
-      "time": "13h30",
-      "headline": "Resgates de fundos de infraestrutura somam R$ 44 bi no ano"
-    },
-    {
-      "time": "13h30",
-      "headline": "DI futuro abre em leve alta com aversão a risco externa"
-    },
-    {
-      "time": "19h31",
-      "headline": "Tesouro revê dívida bruta para cima até 2031"
-    },
-    {
-      "time": "19h31",
-      "headline": "Focus: IPCA sobe e PIB recua para 2026"
-    },
-    {
-      "time": "19h31",
-      "headline": "Guilherme Mello é cotado para assessoria econômica do Planalto"
-    },
-    {
-      "time": "19h31",
-      "headline": "Lula se reúne com Tarciana em meio a rumor de troca no BB"
-    },
-    {
-      "time": "19h31",
-      "headline": "Wall Street fecha em baixa com tensão Cuba-EUA"
+      "time": "07h31",
+      "headline": "Petróleo cai e devolve alta pós-ataque dos EUA a Cuba"
     }
   ]
 }
