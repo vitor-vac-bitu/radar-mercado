@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "headlines": [
     {
       "time": "07h31",
-      "headline": "Tesouro eleva projeção de dívida pública"
+      "headline": "Tesouro projeta déficit de 0,5% do PIB em 2026"
     },
     {
       "time": "07h31",
-      "headline": "Mercado vê déficit primário em 2027, não superávit"
+      "headline": "Juros recuam e Ibovespa sobe com sinal fiscal"
     },
     {
       "time": "07h31",
-      "headline": "Governo quer monitorar R$ 547 bi em benefícios fiscais"
+      "headline": "BMO vê real sem apoio do petróleo e do carry em 2027"
     },
     {
       "time": "07h31",
-      "headline": "Restrição do CMN seca ofertas de FIDCs de créditos judiciais"
+      "headline": "Lula fecha novos nomes de ministros antes da posse"
     },
     {
       "time": "07h31",
-      "headline": "Petróleo cai e devolve alta pós-ataque dos EUA a Cuba"
-    },
-    {
-      "time": "13h31",
-      "headline": "Desemprego recua a 5%, mínima da série histórica"
-    },
-    {
-      "time": "13h31",
-      "headline": "Bolsas de NY recuam com Treasuries em alta"
-    },
-    {
-      "time": "13h31",
-      "headline": "DI sobe no penúltimo pregão do ano, no embalo externo"
-    },
-    {
-      "time": "13h31",
-      "headline": "Petróleo pressionado por tensão em Ormuz e no Irã"
-    },
-    {
-      "time": "13h31",
-      "headline": "BBAS3 sobe com confirmação de novo CEO"
-    },
-    {
-      "time": "19h31",
-      "headline": "Tesouro vê como factível superávit acima de R$ 80 bi em 2027"
-    },
-    {
-      "time": "19h31",
-      "headline": "Déficit primário recua 55% em novembro"
-    },
-    {
-      "time": "19h31",
-      "headline": "Lula indica Rossano Maranhão para presidência do BB"
-    },
-    {
-      "time": "19h31",
-      "headline": "Tesouro culpa subsídio a combustíveis por déficit em 2026"
-    },
-    {
-      "time": "19h31",
-      "headline": "Borges sai da equipe de Trabuco na Fazenda"
+      "headline": "Tesouro encurta prazos e reduz venda de NTN-B longa"
     }
   ]
 }
