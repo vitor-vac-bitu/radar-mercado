@@ -1,65 +1,25 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "headlines": [
     {
-      "time": "07h31",
-      "headline": "Tesouro projeta déficit de 0,5% do PIB em 2026"
+      "time": "07h30",
+      "headline": "Caged fraco derruba DI curto, ata do Fed trava longo"
     },
     {
-      "time": "07h31",
-      "headline": "Juros recuam e Ibovespa sobe com sinal fiscal"
+      "time": "07h30",
+      "headline": "Bolsas de NY caem com IA e juros mais altos"
     },
     {
-      "time": "07h31",
-      "headline": "BMO vê real sem apoio do petróleo e do carry em 2027"
+      "time": "07h30",
+      "headline": "Estrangeiro reforça compra de juro local para 2027"
     },
     {
-      "time": "07h31",
-      "headline": "Lula fecha novos nomes de ministros antes da posse"
+      "time": "07h30",
+      "headline": "DPF sobe 1,82% em novembro e chega a R$ 9,674 tri"
     },
     {
-      "time": "07h31",
-      "headline": "Tesouro encurta prazos e reduz venda de NTN-B longa"
-    },
-    {
-      "time": "13h31",
-      "headline": "Dívida pública bate 83,6% do PIB em novembro"
-    },
-    {
-      "time": "13h31",
-      "headline": "Caged: pior novembro desde 2020, saldo quase zero"
-    },
-    {
-      "time": "13h31",
-      "headline": "Dólar renova máxima em 22 meses no exterior"
-    },
-    {
-      "time": "13h31",
-      "headline": "Incerteza econômica recua em dezembro, diz FGV"
-    },
-    {
-      "time": "13h31",
-      "headline": "Déficit das estatais federais bate recorde em 2026"
-    },
-    {
-      "time": "19h31",
-      "headline": "Fed sinaliza novas altas de juros em meio a inflação persistente"
-    },
-    {
-      "time": "19h31",
-      "headline": "Juros curtos caem com Caged fraco, ata do Fed trava ponta longa"
-    },
-    {
-      "time": "19h31",
-      "headline": "Ibovespa fecha ano com pior alta nominal desde 2024"
-    },
-    {
-      "time": "19h31",
-      "headline": "Dólar fecha 2026 em alta de 4,39% ante o real"
-    },
-    {
-      "time": "19h31",
-      "headline": "Petróleo recua mais de 3% com estoques nos EUA"
+      "time": "07h30",
+      "headline": "Fachin suspende R$ 1,2 bi em precatórios da Funai"
     }
   ]
 }
